@@ -207,15 +207,14 @@ article {
 }
 
 .contact-container h2 {
-margin-bottom: 1.125em; 
+margin-bottom: 1.1em; 
 }
 	
 article.contact {
 	width: 20em;
 	margin: auto;
 	margin-top: 6em;
-	line-height: 1em;
-	line-height: 1em;
+	line-height: 1.25em;
 	background-color: rgba(50, 50, 100, 0.9);
 	padding: 1.5em 1.5em;
 	color: rgb(255 255 255);
@@ -356,7 +355,6 @@ body {
 
 .card p {
 	font-size: 1rem;
-	line-height: 1.5;
 	margin-bottom: 2rem;
 }
 
