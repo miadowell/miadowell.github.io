@@ -114,6 +114,11 @@ div.contact-container {
 /* >>> IMPORTANT: you have to change the wrap of the content of your home page (index) in a div with a class home-container to make it work. If you used a div with the class container on your home, you’ll only need to change the name of the class. And you need a div with the class container and all the other pages.  */
 
 
+a[href^="tel"] {
+	color: inherit;
+	text-decoration: none;
+}
+
 main {
 	padding: 1em 2em 4em;
 }
@@ -125,7 +130,7 @@ img {
 }
 h1 img {
 	display: block;
-	width: 180px;
+	width: 200px;
 	margin-left: 0.25em;
 }
 
@@ -265,7 +270,7 @@ p.slogan {
 	font-size: 2em;
 	font-family: sans-serif;
 	font-style: italic;
-	margin: 0.5em 2em 0.5em 2em;
+	margin: 0.5em 0em 0.5em 0em;
 	color: rgb(255 255 255);
 	background-color: rgba(50, 50, 100, 0.9);
 	padding: 0.5em;
@@ -399,6 +404,9 @@ body {
 	p.slogan {
 		font-size: 3em;
 	}
+	p.slogan {
+	margin: 0.5em 2em 0.5em 2em;
+}
 
 	body {
 		background-color: rgb(50, 50, 100);
